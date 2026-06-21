@@ -1,0 +1,7 @@
+﻿$env:DATABENTO_API_KEY = 'db-3DRhkfHxSYavPB68yiNjQgGEAVq8A'
+Set-Location 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final'
+& 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\.venv\Scripts\python.exe' src\fetch_data.py 2>&1 | Tee-Object 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\pipeline.log'
+& 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\.venv\Scripts\python.exe' src\reaction_time.py 2>&1 | Tee-Object 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\pipeline.log' -Append
+& 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\.venv\Scripts\python.exe' src\build_dataset.py 2>&1 | Tee-Object 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\pipeline.log' -Append
+& 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\.venv\Scripts\python.exe' src\train.py 2>&1 | Tee-Object 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\pipeline.log' -Append
+& 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\.venv\Scripts\python.exe' src\evaluate.py 2>&1 | Tee-Object 'C:\Users\yoga\OneDrive\바탕 화면\random_python_sources\neural-net-final\pipeline.log' -Append

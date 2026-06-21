@@ -1,0 +1,187 @@
+event_id,datetime_et,category,dataset,symbol,stype_in,scheduled,search_minutes,description
+fomc_2022_01,2022-01-26 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC statement hawkish pivot
+fomc_2022_03,2022-03-16 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC first hike of cycle +25bp
+fomc_2022_05,2022-05-04 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +50bp Powell rules out 75
+fomc_2022_06,2022-06-15 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +75bp first since 1994
+fomc_2022_09,2022-09-21 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +75bp higher dots
+fomc_2022_11,2022-11-02 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +75bp hawkish presser
+fomc_2022_12,2022-12-14 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +50bp hawkish dots
+fomc_2023_02,2023-02-01 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +25bp disinflation remark
+fomc_2023_03,2023-03-22 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +25bp amid SVB stress
+fomc_2023_05,2023-05-03 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +25bp penultimate hike discussion
+fomc_2023_07,2023-07-26 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC +25bp final hike 5.25-5.50 pct
+fomc_2023_09,2023-09-20 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold higher-for-longer dots
+fomc_2023_12,2023-12-13 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold dovish pivot 3 cuts dots
+fomc_2024_01,2024-01-31 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold pushed back cut expectations
+fomc_2024_03,2024-03-20 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold 3 cuts still expected 2024
+fomc_2024_05,2024-05-01 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold hawkish no cuts near term
+fomc_2024_07,2024-07-31 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold cut signal for September
+fomc_2024_09,2024-09-18 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC -50bp first cut of cycle
+fomc_2024_11,2024-11-07 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC -25bp post-election rate cut
+fomc_2024_12,2024-12-18 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hawkish cut SPX -3 pct
+fomc_2025_01,2025-01-29 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold inflation language
+fomc_2025_03,2025-03-19 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold stagflation tariff uncertainty
+fomc_2025_05,2025-05-07 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold tariff wait-and-see
+fomc_2025_09,2025-09-17 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC -25bp resumption of cuts
+jackson_2022,2022-08-26 10:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,Powell Jackson Hole pain speech
+jackson_2023,2023-08-25 10:05,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,Powell Jackson Hole higher for longer
+jackson_2024,2024-08-23 10:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,Powell Jackson Hole time has come to cut
+cpi_2021_11,2021-11-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Oct CPI 6.2 pct 31yr high
+cpi_2022_01,2022-01-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Dec CPI 7.5 pct 40-year high shock
+cpi_2022_03,2022-03-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Feb CPI 7.9 pct Ukraine-era peak
+cpi_2022_06,2022-06-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May CPI 8.6 pct shock
+cpi_2022_09,2022-09-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Aug CPI hot SPX -4.3 pct
+cpi_2022_10,2022-10-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Sep CPI hot intraday reversal
+cpi_2022_11,2022-11-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Oct CPI cool SPX +5.5 pct
+cpi_2023_01,2023-01-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Dec CPI in line disinflation
+cpi_2023_02,2023-02-14 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jan CPI 6.4 pct hotter than expected
+cpi_2023_06,2023-06-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May CPI 4.0 pct cool disinflation rally
+cpi_2023_11,2023-11-14 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Oct CPI 3.2 pct cool SPX +1.9 pct
+cpi_2024_02,2024-02-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jan CPI 3.1 pct hot SPX -1.4 pct
+cpi_2024_04,2024-04-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar CPI 3.5 pct hot cut hopes crushed
+cpi_2024_09,2024-09-11 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Aug CPI in-line 2.5 pct volatile
+nfp_2022_11,2022-11-04 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Oct NFP +261k beat hawkish signal
+nfp_2023_01,2023-01-06 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Dec NFP +223k goldilocks
+nfp_2023_07,2023-07-07 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun NFP +209k first below expectations
+nfp_2024_03,2024-03-08 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Feb NFP +275k beat strong labor
+nfp_2024_08,2024-08-02 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Weak NFP recession scare
+nfp_2024_10,2024-10-04 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Strong NFP beat
+nfp_2025_08,2025-08-01 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,NFP huge downward revisions
+ap_hack_2013,2013-04-23 13:07,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,10,AP hacked tweet White House explosion flash crash
+sp_downgrade_2011,2011-08-05 20:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,120,SP 500 AAA US downgrade Sunday futures gap
+brexit_2016,2016-06-23 21:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,180,Brexit referendum vote night futures sell-off
+trump_elect_2016,2016-11-08 19:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,300,Trump election 2016 night futures crash then rally
+trade_war_2018,2018-03-22 12:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,Trump 25 pct tariffs on China memo signed
+volmageddon_2018,2018-02-05 15:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,VIX spike XIV collapse selloff
+covid_gap_2020,2020-02-23 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,Italy COVID outbreak Sunday futures gap
+covid_limit_2020a,2020-03-08 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,Oil war plus COVID futures limit down
+covid_limit_2020b,2020-03-12 09:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,15,COVID circuit breaker cash open
+ukraine_2022,2022-02-23 21:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,90,Russia invades Ukraine overnight futures
+svb_run_2023,2023-03-10 09:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,SVB bank run collapse cash market open
+credit_suisse_2023,2023-03-15 08:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,Credit Suisse emergency SNB backstop
+us_debt_downgrade_2023,2023-08-01 20:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,Fitch US AAA downgrade after-hours futures
+hamas_2023,2023-10-08 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,Hamas attack on Israel Sunday futures
+trump_shot_2024,2024-07-14 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,Trump assassination attempt Sat 18:11 -> Sunday futures open
+iran_israel_2024,2024-04-14 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,Iran drone attack Israel Sunday futures
+yen_carry_2024,2024-08-04 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,90,Yen carry unwind Nikkei crash Sunday futures
+china_stim_2024,2024-09-24 09:30,geopolitical,GLBX.MDP3,NQ.v.0,continuous,0,30,China PBOC major stimulus NQ rally
+deepseek_2025,2025-01-26 19:00,geopolitical,GLBX.MDP3,NQ.v.0,continuous,0,180,DeepSeek AI shock Sunday night NQ futures
+liberation_2025,2025-04-02 16:20,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,40,Liberation Day reciprocal tariff chart after close
+tariff_pause_2025,2025-04-09 13:18,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,10,Trump 90-day tariff pause Truth Social post
+israel_iran_2025,2025-06-12 20:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,120,Israel strikes Iran overnight futures
+election_2024,2024-11-05 19:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,240,US election night results futures rally
+tsla_funding_2018,2018-08-07 12:48,earnings,XNAS.ITCH,TSLA,raw_symbol,0,10,Musk funding secured tweet
+meta_earn_2022,2022-02-02 16:05,earnings,XNAS.ITCH,FB,raw_symbol,0,15,Meta Q4 miss after hours -23 pct
+amzn_earn_2022,2022-04-28 16:01,earnings,XNAS.ITCH,AMZN,raw_symbol,0,15,Amazon Q1 miss after hours
+tsla_starship_2023,2023-04-20 09:33,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,SpaceX Starship first flight explosion
+nvda_earn_2023,2023-05-24 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA guidance shock after hours +24 pct
+nvda_earn_2024,2024-02-21 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA blowout earnings after hours
+unh_ceo_2024,2024-12-04 06:45,earnings,DBEQ.BASIC,UNH,raw_symbol,0,120,UnitedHealthcare CEO shot pre-market
+tsla_feud_2025,2025-06-05 12:10,earnings,XNAS.ITCH,TSLA,raw_symbol,0,60,Trump Musk public feud TSLA -14 pct
+nvda_deepseek_2025,2025-01-27 09:30,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,DeepSeek selloff NVDA -17 pct cash open
+aapl_earn_2022q3,2022-07-28 16:30,earnings,XNAS.ITCH,AAPL,raw_symbol,0,15,AAPL Q3 beat services record growth
+aapl_earn_2023q2,2023-05-04 16:30,earnings,XNAS.ITCH,AAPL,raw_symbol,0,15,AAPL Q2 beat services record
+aapl_earn_2024q2,2024-05-02 16:30,earnings,XNAS.ITCH,AAPL,raw_symbol,0,15,AAPL Q2 110B buyback surprise rally
+msft_earn_2023q2,2023-01-24 16:30,earnings,XNAS.ITCH,MSFT,raw_symbol,0,15,MSFT Q2 miss layoffs announced
+msft_earn_2023q4,2023-07-25 16:30,earnings,XNAS.ITCH,MSFT,raw_symbol,0,15,MSFT Q4 Azure cloud beat
+msft_earn_2024q2,2024-01-30 16:30,earnings,XNAS.ITCH,MSFT,raw_symbol,0,15,MSFT Q2 beat Azure cloud growth
+googl_earn_2022q3,2022-10-25 16:30,earnings,XNAS.ITCH,GOOGL,raw_symbol,0,15,GOOGL Q3 miss -7 pct after hours
+googl_earn_2023q1,2023-04-25 16:30,earnings,XNAS.ITCH,GOOGL,raw_symbol,0,15,GOOGL Q1 beat cloud rebound
+googl_earn_2024q1,2024-04-25 16:30,earnings,XNAS.ITCH,GOOGL,raw_symbol,0,15,GOOGL Q1 beat first dividend declared
+meta_earn_2022q3,2022-10-26 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q3 miss -24 pct metaverse spend
+meta_earn_2023q1,2023-04-26 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q1 beat year of efficiency +14 pct
+meta_earn_2024q1,2024-04-24 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q1 beat guidance disappoint
+amzn_earn_2022q3,2022-10-27 16:30,earnings,XNAS.ITCH,AMZN,raw_symbol,0,15,AMZN Q3 miss AWS slowdown -12 pct
+amzn_earn_2023q2,2023-08-03 16:30,earnings,XNAS.ITCH,AMZN,raw_symbol,0,15,AMZN Q2 beat AWS reaccelerating
+tsla_earn_2022q3,2022-10-19 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q3 miss delivery concerns
+tsla_earn_2024q1,2024-04-23 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q1 miss -5 pct layoffs announced
+nvda_earn_2022q3,2022-11-16 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q3 miss gaming segment collapse
+amd_earn_2022q3,2022-11-01 16:30,earnings,XNAS.ITCH,AMD,raw_symbol,0,15,AMD Q3 miss -24 pct after hours
+amd_earn_2023q2,2023-08-01 16:30,earnings,XNAS.ITCH,AMD,raw_symbol,0,15,AMD Q2 data center ramp guidance
+amd_earn_2024q1,2024-04-30 16:30,earnings,XNAS.ITCH,AMD,raw_symbol,0,15,AMD Q1 MI300 beat data center
+fomc_2011_09,2011-09-21 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC Operation Twist $400B sell short buy long
+fomc_2012_09,2012-09-13 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC QE3 open-ended MBS $40B per month
+fomc_2013_06,2013-06-19 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC Bernanke taper timeline 2013 end
+fomc_2013_09,2013-09-18 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC no-taper surprise rally
+fomc_2013_12,2013-12-18 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC first taper $10B reduction QE
+fomc_2014_10,2014-10-29 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC QE end final taper
+fomc_2015_09,2015-09-17 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold amid China concerns liftoff delayed
+fomc_2015_12,2015-12-16 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC first rate hike since 2006
+fomc_2016_12,2016-12-14 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC second hike hawkish dots 3 hikes 2017
+fomc_2017_12,2017-12-13 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC fifth hike tax reform backdrop
+fomc_2018_03,2018-03-21 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC sixth hike Powell first press conference
+fomc_2018_12,2018-12-19 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hawkish hike autopilot comment SPX -7pct
+fomc_2019_01,2019-01-30 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold patient pivot dovish surprise
+fomc_2019_07,2019-07-31 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC first rate cut since 2008 mid-cycle
+fomc_2020_03a,2020-03-03 10:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,30,FOMC emergency cut 50bp COVID first response
+fomc_2020_03b,2020-03-15 17:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,120,FOMC emergency cut to zero QE Sunday night
+fomc_2021_06,2021-06-16 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hawkish dots 2 hikes 2023 tapering signal
+fomc_2021_11,2021-11-03 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC taper announced $15B per month reduction
+fomc_2021_12,2021-12-15 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC faster taper 3 hikes 2022 dots
+fomc_2024_06,2024-06-12 14:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,15,FOMC hold 1 cut still 2024 CPI same morning
+jackson_2020,2020-08-27 09:10,monetary,GLBX.MDP3,ES.v.0,continuous,1,20,Powell Jackson Hole average inflation targeting AIT framework
+jackson_2021,2021-08-27 10:00,monetary,GLBX.MDP3,ES.v.0,continuous,1,20,Powell Jackson Hole tapering could begin this year
+cpi_2021_05,2021-05-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Apr CPI 4.2pct first major inflation shock
+cpi_2021_06,2021-06-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May CPI 5.0pct transitory debate
+cpi_2021_07,2021-07-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun CPI 5.4pct persistent inflation
+cpi_2021_12,2021-12-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Nov CPI 6.8pct 39yr high
+cpi_2022_04,2022-04-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar CPI 8.5pct peak reading
+cpi_2022_05,2022-05-11 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Apr CPI 8.3pct sticky above estimates
+cpi_2022_07,2022-07-13 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun CPI 9.1pct 40yr peak SPX -1.2pct
+cpi_2022_08,2022-08-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jul CPI 8.5pct cooling surprise rally
+cpi_2023_04,2023-04-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar CPI 5.0pct continued cooling
+cpi_2023_07,2023-07-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun CPI 3.0pct below expectations
+cpi_2024_01,2024-01-11 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Dec CPI 3.4pct above estimate cuts delayed
+cpi_2024_03,2024-03-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Feb CPI 3.2pct above 3pct sticky
+cpi_2024_06,2024-06-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May CPI 3.3pct in line FOMC day
+cpi_2024_07,2024-07-11 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun CPI 3.0pct below 3pct rally
+cpi_2024_10,2024-10-10 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Sep CPI 2.4pct above estimate
+cpi_2025_02,2025-02-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jan CPI 3.0pct tariff inflation fears
+cpi_2025_03,2025-03-12 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Feb CPI 2.8pct tariff impact beginning
+nfp_2020_04,2020-04-03 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar NFP -701k first COVID job losses
+nfp_2020_05,2020-05-08 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Apr NFP -20.5M peak COVID job loss
+nfp_2020_06,2020-06-05 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May NFP +2.5M surprise recovery
+nfp_2021_05,2021-05-07 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Apr NFP +266k massive miss vs 1M expected
+nfp_2021_06,2021-06-04 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,May NFP +559k beats strong reopening
+nfp_2022_01,2022-01-07 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Dec NFP +199k miss low unemployment rate
+nfp_2022_07,2022-07-08 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jun NFP +372k massive beat recession fears ease
+nfp_2022_09,2022-09-02 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Aug NFP +315k strong tight labor market
+nfp_2023_05,2023-05-05 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Apr NFP +253k beat amid banking stress
+nfp_2024_04,2024-04-05 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar NFP +303k beat strong labor market
+nfp_2025_02,2025-02-07 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Jan NFP +143k miss DOGE uncertainty
+nfp_2025_04,2025-04-04 08:30,macro,GLBX.MDP3,ES.v.0,continuous,1,15,Mar NFP +228k pre-tariff strong
+taper_tantrum_2013,2013-05-22 10:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,Bernanke Senate taper hint 10-yr +50bp spike
+greek_default_2015,2015-06-28 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,120,Greece capital controls Sunday futures gap
+china_selloff_2015,2015-08-24 09:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,China selloff US open Dow -1000 at open
+china_circuit_2016,2016-01-04 09:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,China circuit breaker first 2016 day global selloff
+oil_negative_2020,2020-04-20 13:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,WTI futures go negative -37 per barrel
+covid_vaccine_2020,2020-11-09 09:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,30,Pfizer vaccine 90pct efficacy value rotation rally
+gamestop_2021,2021-01-27 09:30,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,60,GME short squeeze peak VIX spike broad selloff
+evergrande_2021,2021-09-20 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,90,Evergrande default fears Sunday futures contagion
+taiwan_pelosi_2022,2022-08-02 18:00,geopolitical,GLBX.MDP3,ES.v.0,continuous,0,120,Pelosi Taiwan visit China military response futures
+nflx_earn_2022q1,2022-04-19 16:30,earnings,XNAS.ITCH,NFLX,raw_symbol,0,15,NFLX Q1 -200k subs first miss -35pct after hours
+nflx_earn_2022q3,2022-10-18 16:30,earnings,XNAS.ITCH,NFLX,raw_symbol,0,15,NFLX Q3 beat subs recovery +12pct after hours
+coin_earn_2022q1,2022-05-10 16:30,earnings,XNAS.ITCH,COIN,raw_symbol,0,15,COIN Q1 massive miss crypto winter -26pct AH
+nvda_earn_2021q2,2021-08-18 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q2 beat gaming crypto mining peak
+nvda_earn_2022q1,2022-05-25 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q1 guidance cut gaming decline
+nvda_earn_2022q2,2022-08-24 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q2 miss gaming channel clear
+nvda_earn_2023q2,2023-08-23 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q2 blowout $16B guidance data center AI
+nvda_earn_2023q3,2023-11-21 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q3 beat H100 demand strong
+nvda_earn_2025q1,2025-05-28 16:20,earnings,XNAS.ITCH,NVDA,raw_symbol,0,15,NVDA Q1 beat Blackwell ramp 35B revenue
+meta_earn_2023q3,2023-10-25 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q3 beat AI efficiency strong revenue
+meta_earn_2024q2,2024-07-31 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q2 beat strong guidance AI investment
+meta_earn_2025q1,2025-04-30 16:05,earnings,XNAS.ITCH,META,raw_symbol,0,15,META Q1 beat AI ad platform strength
+tsla_earn_2022q2,2022-07-20 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q2 miss Shanghai shutdown inventory
+tsla_earn_2022q4,2023-01-25 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q4 miss margin pressure price cuts
+tsla_earn_2023q2,2023-07-19 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q2 miss price cuts impact margins
+tsla_earn_2024q3,2024-10-23 16:30,earnings,XNAS.ITCH,TSLA,raw_symbol,0,15,TSLA Q3 beat deliveries robotaxi day
+amzn_earn_2023q4,2024-02-01 16:30,earnings,XNAS.ITCH,AMZN,raw_symbol,0,15,AMZN Q4 beat AWS acceleration 13pct growth
+amzn_earn_2024q2,2024-08-01 16:30,earnings,XNAS.ITCH,AMZN,raw_symbol,0,15,AMZN Q2 beat AWS strong advertising revenue
+aapl_earn_2023q4,2023-11-02 16:30,earnings,XNAS.ITCH,AAPL,raw_symbol,0,15,AAPL Q4 beat China weakness concern
+aapl_earn_2024q4,2024-10-31 16:30,earnings,XNAS.ITCH,AAPL,raw_symbol,0,15,AAPL Q4 beat iPhone 16 AI features
+msft_earn_fy24q4,2024-07-30 16:30,earnings,XNAS.ITCH,MSFT,raw_symbol,0,15,MSFT FY24Q4 beat Azure Copilot momentum
+msft_earn_fy25q3,2025-04-30 16:30,earnings,XNAS.ITCH,MSFT,raw_symbol,0,15,MSFT FY25Q3 beat Azure 33pct AI demand
+googl_earn_2023q3,2023-10-24 16:30,earnings,XNAS.ITCH,GOOGL,raw_symbol,0,15,GOOGL Q3 beat cloud reaccelerating YouTube
+googl_earn_2024q3,2024-10-29 16:30,earnings,XNAS.ITCH,GOOGL,raw_symbol,0,15,GOOGL Q3 beat YouTube Cloud strong
+amd_earn_2023q4,2024-01-30 16:30,earnings,XNAS.ITCH,AMD,raw_symbol,0,15,AMD Q4 MI300 beat data center ramp
+amd_earn_2024q3,2024-10-29 16:30,earnings,XNAS.ITCH,AMD,raw_symbol,0,15,AMD Q3 data center strong beat

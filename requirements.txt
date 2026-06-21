@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+databento
+yfinance
+streamlit
+plotly
+matplotlib
+python-docx
+python-pptx
+pytz

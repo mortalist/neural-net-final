@@ -1,0 +1,7 @@
+secret.py
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+.omc/
+pipeline.log
